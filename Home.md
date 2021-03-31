@@ -1,1 +1,1 @@
-Welcome to the ManjiApi wiki!
+# ManjiApi Docs
